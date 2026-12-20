@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"nombre": "Paralelo 25", "grupo": "Disputa de Atacama entre Bolivia y Chile (1818-1879)", "km": 183.5}, "geometry": {"type": "LineString", "coordinates": [[-68.65003305710653, -25.00000381316162], [-70.46736873022584, -25.00000014825501]]}}]}

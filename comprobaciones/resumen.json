@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Paralelo 23° (reclamado por Manuel Bulnes en 1842) bahía de Mejillones",
+  "grupo": "Disputa de Atacama entre Bolivia y Chile (1818-1879)",
+  "km": 383.2,
+  "categoria": "trazados",
+  "archivo": "paralelo_23_reclamado_por_manuel_bulnes_en_1842_bahia_de_mejillones"
+ },
+ {
+  "nombre": "Paralelo 24° (límite Tratado de 1866 y 1874)",
+  "grupo": "Disputa de Atacama entre Bolivia y Chile (1818-1879)",
+  "km": 412.5,
+  "categoria": "limites",
+  "archivo": "paralelo_24_limite_tratado_de_1866_y_1874"
+ },
+ {
+  "nombre": "Reclamado por Bolivia como límite original uti possidetis",
+  "grupo": "Disputa de Atacama entre Bolivia y Chile (1818-1879)",
+  "km": 255.3,
+  "categoria": "trazados",
+  "archivo": "reclamado_por_bolivia_como_limite_original_uti_possidetis"
+ },
+ {
+  "nombre": "Reclamado por Chile como límite original uti possidetis en la desembocadura del río Loa",
+  "grupo": "Disputa de Atacama entre Bolivia y Chile (1818-1879)",
+  "km": 815.5,
+  "categoria": "trazados",
+  "archivo": "reclamado_por_chile_como_limite_original_uti_possidetis_en_la_desemboc"
+ },
+ {
+  "nombre": "Zona de beneficios mutuos establecida en 1866",
+  "grupo": "Disputa de Atacama entre Bolivia y Chile (1818-1879)",
+  "km2": 60397.4,
+  "categoria": "zonas",
+  "archivo": "zona_de_beneficios_mutuos_establecida_en_1866"
+ },
+ {
+  "nombre": "Paralelo 25",
+  "grupo": "Disputa de Atacama entre Bolivia y Chile (1818-1879)",
+  "km": 183.5,
+  "categoria": "trazados",
+  "archivo": "paralelo_25"
+ }
+]
